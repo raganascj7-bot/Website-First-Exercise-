@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Resource Hub</title>
+    <link rel="stylesheet" href="styles.css" >
+</head>
+<body>
+    <header class="header">
+        <img src="library.webp" alt="Campus Library">
+
+        <h1>Student Campus Resource</h1>
+    </header>
+    <section class="schedule-section">
+        <h2>PN2 Weekly Class Schedule</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Time</th>
+                        <th>Course</th>
+                        <th>Instructor</th>
+                        <th>Room Venue</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="5">Monday</td>
+                        <td>8:30 - 9:30</td>
+                        <td>COMP 1</td>
+                        <td>Mr. Aliazon</td>
+                        <td>IC-1004</td>
+                    </tr>
+                    <tr>
+                        <td>9:30 - 10:30</td>
+                        <td>SPEC 1</td>
+                        <td>Ms. Tan</td>
+                        <td>IC-1003</td>
+                    </tr>
+                    <tr>
+                        <td>11:30 - 12:30</td>
+                        <td>PROG 1</td>
+                        <td>Mr. Violdan</td>
+                        <td>IC-1008</td>
+                    </tr>
+                    <tr>
+                        <td>12:30 - 1:30</td>
+                        <td>GE MWW</td>
+                        <td>Mr. Rebayla</td>
+                        <td>IC-16002</td>
+                    </tr>
+                    <tr>
+                        <td>3:30 - 4:30</td>
+                        <td>GUIDANCE 1</td>
+                        <td>Mr. Rebonque</td>
+                        <td>IC-1009</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">Tuesday</td>
+                        <td>10:30 - 12:00</td>
+                        <td>ReEd 1</td>
+                        <td>Mr. Sebial</td>
+                        <td>IC-1601</td>
+                    </tr>
+                    <tr>
+                        <td>4:30 - 6:00</td>
+                        <td>EP 1</td>
+                        <td>Ms. Takya</td>
+                        <td>IC-1008</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="5">Wednesday</td>
+                        <td>8:30 - 9:30</td>
+                        <td>COMP 1</td>
+                        <td>Mr. Aliazon</td>
+                        <td>IC-1004</td>
+                    </tr>
+                    <tr>
+                        <td>9:30 - 10:30</td>
+                        <td>SPEC 1</td>
+                        <td>Ms. Tan</td>
+                        <td>IC-1003</td>
+                    </tr>
+                    <tr>
+                        <td>11:30 - 12:30</td>
+                        <td>PROG 1</td>
+                        <td>Mr. Violdan</td>
+                        <td>IC-1008</td>
+                    </tr>
+                    <tr>
+                        <td>12:30 - 1:30</td>
+                        <td>GE MWW</td>
+                        <td>Mr. Rebayla</td>
+                        <td>IC-16002</td>
+                    </tr>
+                    <tr>
+                        <td>3:30 - 5:30</td>
+                        <td>PATHFit 1</td>
+                        <td>Mr. Gun-Niel</td>
+                        <td>BASAK-Gym 1</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">Thursday</td>
+                        <td>10:30 - 12:00</td>
+                        <td>ReEd 1</td>
+                        <td>Mr. Sebial</td>
+                        <td>IC-1601</td>
+                    </tr>
+                    <tr>
+                        <td>4:30 - 6:00</td>
+                        <td>EP 1</td>
+                        <td>Ms. Takya</td>
+                        <td>IC-1008</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="4">Friday</td>
+                        <td>8:30 - 9:30</td>
+                        <td>COMP 1</td>
+                        <td>Mr. Aliazon</td>
+                        <td>IC-1004</td>
+                    </tr>
+                    <tr>
+                        <td>9:30 - 10:30</td>
+                        <td>SPEC 1</td>
+                        <td>Ms. Tan</td>
+                        <td>IC-1003</td>
+                    </tr>
+                    <tr>
+                        <td>11:30 - 12:30</td>
+                        <td>PROG 1</td>
+                        <td>Mr. Violdan</td>
+                        <td>IC-1008</td>
+                    </tr>
+                    <tr>
+                        <td>12:30 - 1:30</td>
+                        <td>GE MWW</td>
+                        <td>Mr. Rebayla</td>
+                        <td>IC-16002</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>8:30 - 12:00</td>
+                        <td>CWTS</td>
+                        <td>Mr. Maningo</td>
+                        <td>USJ-R Coliseum</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <section class="form-section">
+        <h2>Request Study Resources</h2>
+        <form id="resource-form">
+            <div class="form-group">
+                <label for="student-name">Full Name:</label>
+                <input type="text" id="student-name" required>
+            </div>
+            <div class="form-group">
+                <label for="student-id">Student ID:</label>
+                <input type="number" id="student-id" required>
+            </div>
+            <div class="form-group">
+                <label for="resource-type">Resource Type:</label>
+                <select id="resource-type" required>
+                    <option value="">Select One</option>
+                    <option value="textbook">Textbook Copy</option>
+                    <option value="notes">Lecture Notes</option>
+                    <option value="tutoring">Tutoring Session</option>
+                    <option value="other">Other</option>
+            </div>
+            <div class="form-group">
+                <label for="resource-details">Details:</label>
+                <textarea id="resource-details" rows="4" required></textarea>
+            </div>
+            <button type="submit" id="submit-btn">Submit Request</button>
+            <p id="form-alert" class="hidden">Request submitted successfully! We'll contact you within 24 hours</p>
+        </form>
+    </section>
+    <section class="links-section">
+        <h2>Useful Campus Links</h2>
+        <div class="card-container">
+            <a href="https://usjr.edu.ph/library" target="_blank" class="card">
+            <img src="library.webp" alt="University Library">
+            <p>University Library (e-books & research databases)</p>
+            </a>
+            <a href="https://usjr.edu.ph/services" target="_blank" class="card">
+                <img src="council.jpg" alt="Student Services">
+                <p>Student Services</p>
+            </a>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
